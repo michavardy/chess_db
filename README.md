@@ -17,7 +17,10 @@ also to learn how to create volumes in kubernetes and learn how to protect API w
 
 #### to test 
 ```bash
+uvicorn backend.main:app --host 0.0.0.0 --port 8000
 npm start ## start the web server
+curl -u micha.vardy@tufin.com:123456 http://localhost:8000/chess-db/
+
 
 ```
 
